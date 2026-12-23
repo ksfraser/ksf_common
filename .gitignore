@@ -1,2 +1,22 @@
 # Ignore the vendor directory
 /vendor/
+
+# Editor swap files
+*.swp
+*.swo
+*.swn
+.*.swp
+.*.swo
+.*.swn
+
+# Editor backup files
+*~
+.*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+debug.log
